@@ -1,0 +1,22 @@
+{
+  "name": "brand-identity-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "fresh": "curl -X POST http://localhost:3000/api/cache/clear 2>/dev/null || echo 'Cache will be empty on start' && npm start",
+    "test:colors": "node ../test-frontend-integration.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-cache": "^5.1.2",
+    "openai": "^4.67.3",
+    "puppeteer": "^23.9.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
